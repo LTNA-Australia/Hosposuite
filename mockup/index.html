@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>HospoWorks | Point of sale for Australian hospitality</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="shift.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="sunrise" viewBox="0 0 54 42">
+      <path fill="currentColor" d="M0 31v-8l14 1.5L2 17l4.5-7L18 19 12 6l8-3 4 14-1-16h8l-1 16 4-14 8 3-6 13 11.5-9 4.5 7-12 7.5L54 23v8H0Zm0 3h54v6H0z"/>
+    </symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24">
+  <path d="M12 5v14" />
+  <path d="m19 12-7 7-7-7" />
+  </symbol>
+    <symbol id="arrow-up" viewBox="0 0 24 24">
+  <path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+  </symbol>
+    <symbol id="arrow-up-right" viewBox="0 0 24 24">
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+  </symbol>
+    <symbol id="arrow-right" viewBox="0 0 24 24">
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+  </symbol>
+    <symbol id="chevron-down" viewBox="0 0 24 24">
+  <path d="m6 9 6 6 6-6" />
+  </symbol>
+    <symbol id="circle-check" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" />
+  </symbol>
+    <symbol id="x" viewBox="0 0 24 24">
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+  </symbol>
+    <symbol id="menu" viewBox="0 0 24 24">
+  <path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" />
+  </symbol>
+    <symbol id="monitor" viewBox="0 0 24 24">
+  <rect width="20" height="14" x="2" y="3" rx="2" />
+  <line x1="8" x2="16" y1="21" y2="21" />
+  <line x1="12" x2="12" y1="17" y2="21" />
+  </symbol>
+    <symbol id="cooking-pot" viewBox="0 0 24 24">
+  <path d="M2 12h20" />
+  <path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" />
+  <path d="m4 8 16-4" />
+  <path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8" />
+  </symbol>
+    <symbol id="receipt-text" viewBox="0 0 24 24">
+  <path d="M13 16H8" />
+  <path d="M14 8H8" />
+  <path d="M16 12H8" />
+  <path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z" />
+  </symbol>
+    <symbol id="martini" viewBox="0 0 24 24">
+  <path d="M12 12 4.207 4.207A.707.707 0 0 1 4.707 3h14.586a.707.707 0 0 1 .5 1.207z" />
+  <path d="M12 12v10" />
+  <path d="M7 22h10" />
+  </symbol>
+    <symbol id="credit-card" viewBox="0 0 24 24">
+  <rect width="20" height="14" x="2" y="5" rx="2" />
+  <line x1="2" x2="22" y1="10" y2="10" />
+  <path d="M6 14h2" />
+  </symbol>
+    <symbol id="store" viewBox="0 0 24 24">
+  <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+  <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244" />
+  <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" />
+  </symbol>
+    <symbol id="rotate-ccw" viewBox="0 0 24 24">
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  </symbol>
+  <symbol id="cafe" viewBox="0 0 64 64">
+    <g fill="#faf9f5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 16c-7-6 6-6 2-12m5 12c-2-4 7-6 5-10m3 11q1-3 4-5" fill="none"/>
+      <path d="M4 44q25-13 56-1C57 62 10 65 4 44Z" fill="currentColor"/>
+      <path d="M4 44C5 36 56 34 60 43 62 54 8 57 4 44Z"/>
+      <path d="M11 44q4 3 8 3m31-3-3 2" fill="none" stroke-width="2"/>
+      <path d="M45 27C60 17 63 38 43 40l-1-5c13-1 14-10 3-4Z" fill="currentColor"/>
+      <path d="M10 25c1 9 5 20 16 21 14 2 20-5 22-21Z"/>
+      <path d="M11 26c1 12 7 21 19 20q-10-5-11-17Z" fill="currentColor"/>
+      <path d="M10 25C10 17 47 17 48 25c1 8-37 8-38 0Z"/>
+      <path d="M14 28c3-5 25-7 31 0-6 4-26 4-31 0Z" fill="currentColor" stroke="none"/>
+      <path d="M41 34q-1 4-4 6" fill="none" stroke-width="2"/>
+    </g>
+  </symbol>
+  <symbol id="restaurant" viewBox="0 0 64 64">
+    <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#faf9f5">
+      <path d="M4 39C7 63 55 64 60 39Z" fill="currentColor"/>
+      <path d="M4 38C6 25 58 25 60 38 61 55 4 57 4 38Z"/>
+      <path d="M12 41c-1-5 0-8 5-10q1-6 8-7c3-6 12-6 14 0q8 0 9 7 5 1 5 9c-6 7-35 7-41 1Z"/>
+      <path d="M49 5 40 18l-4 2 4 4 3-5L54 8Q55 3 49 5Z" fill="currentColor"/>
+      <path d="M25 24q8 0 11 7m-5-9q6 1 10 9m-23 0q8-10 18 7m-20 0q3-11 13-2m-9 5c5-13 11 9 23-4M28 42q-5-5-6-1m10-9q5-2 12 1m-9 3q11-6 14 3m-2-1-6 5m-3-24 4 3m-7-1 5 4" fill="none"/>
+      <path d="m28 15 4 1m-10 0-1-3m-5 9-4-1" fill="none" stroke-width="2.8"/>
+    </g>
+  </symbol>
+  <symbol id="pub" viewBox="0 0 64 64">
+    <g stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="#faf9f5" transform="rotate(-8 32 32)">
+      <path d="M41 22q18-5 17 5l-1 12q0 6-15 9l-1-6q10-2 10-5l1-9q0-2-10 0Z" fill="currentColor"/>
+      <path d="m10 17 1 34q-5 9 16 9c17 0 19-3 16-9l1-34Z"/>
+      <path d="M11 20q14 6 33 0l-1 30q-15 5-32 0Z" fill="currentColor"/>
+      <path d="M17 29v17m7-11v12m15-21-1 20" stroke="#faf9f5" fill="none" stroke-width="3"/>
+      <path d="M10 22Q2 15 13 10q4-11 14-5 9-4 14 5 9 1 5 10-3 5-11 2l-1 9c-1 4-6 4-6 0v-7q-7 3-10-2-3 3-8 0Z"/>
+      <path d="M15 15q1-4 5-3m10 2q3-4 6 0" stroke-width="2.1" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="bar" viewBox="0 0 64 64">
+    <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" fill="#faf9f5" transform="rotate(6 32 32)">
+      <path d="M30 33q2 15-1 19l-9 4c-2 3 26 3 24 0l-10-4q-2-5-1-19Z" fill="currentColor"/>
+      <path d="M6 13c12 1 35 0 51-1L32 39Z"/>
+      <path d="M15 21q17-1 34 0L32 39Z" fill="currentColor"/>
+      <path d="M51 2 28 29"/>
+      <ellipse cx="37" cy="19" rx="7" ry="5" transform="rotate(-47 37 19)"/>
+      <path d="m38 17 1-1" fill="none" stroke-width="2.1"/>
+      <path d="m24 24 5 5" stroke="#faf9f5" stroke-width="2.1"/>
+    </g>
+  </symbol>
+  <symbol id="bottles" viewBox="0 0 64 64">
+    <g fill="#faf9f5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="rotate(9 46 36)">
+        <path d="M43 11h7v12c0 6 6 6 6 14v18q0 4-19 1V36c0-8 6-7 6-13Z" fill="currentColor"/>
+        <path d="M43 16h7m-8 22q4 1 13 0v12q-7 1-13 0Z" stroke="#faf9f5" stroke-width="1.9"/>
+        <path d="M47 42h4m-4 4h2" stroke-width="1.9"/>
+      </g>
+      <g transform="rotate(-9 22 32)">
+        <path d="M19 5h8l-1 15c0 6 8 5 8 13v23c0 4-22 4-22 0V33c0-8 8-7 8-13Z" fill="currentColor"/>
+        <path d="M20 10h6m-4 11c0 4-6 7-6 10" stroke="#faf9f5" stroke-width="1.9" fill="none"/>
+        <path d="M13 36q10 2 20 0v14q-10 2-20 0Z" stroke="#faf9f5" stroke-width="1.9"/>
+        <path d="m23 40 3 4-3 3-3-3Z" fill="currentColor" stroke-width="1.5"/>
+      </g>
+    </g>
+  </symbol>
+
+
+  </svg>
+
+  <header class="topbar">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="HospoWorks home">
+        <svg aria-hidden="true"><use href="#sunrise"/></svg>HospoWorks
+      </a>
+      <nav id="main-nav" aria-label="Main">
+        <details class="nav-menu">
+          <summary>Product <svg class="icon"><use href="#chevron-down"/></svg></summary>
+          <div class="nav-options">
+            <a href="#shift" data-product="order"><svg class="icon"><use href="#monitor"/></svg>Point of sale</a>
+            <a href="#shift" data-product="kitchen"><svg class="icon"><use href="#cooking-pot"/></svg>Kitchen display</a>
+            <a href="#shift" data-product="close"><svg class="icon"><use href="#receipt-text"/></svg>Cash-up</a>
+          </div>
+        </details>
+        <details class="nav-menu">
+          <summary>Venues <svg class="icon"><use href="#chevron-down"/></svg></summary>
+          <div class="nav-options" id="venue-options"></div>
+        </details>
+        <a href="#connections">Integrations</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+      <button class="button dark access" type="button">Get early access <svg class="icon"><use href="#arrow-up-right"/></svg></button>
+      <button id="toggle-nav" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon"><use href="#menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="pitch">
+        <h1 id="headline">Close the venue.<br><span>Go home.</span></h1>
+        <p>Point of sale, kitchen orders and payments in one place. By the time the last table leaves, your takings are ready to check.</p>
+        <div class="actions">
+          <a class="button orange" href="#shift">See how it works <svg class="icon"><use href="#arrow-down"/></svg></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/closing-time.webp" alt="A smiling bartender at the till at the end of service" fetchpriority="high" width="1254" height="1254">
+        <figcaption class="ticket-wrap">
+          <div class="ticket">
+            <strong>Shift summary</strong>
+            <div class="time">Fri 18 Dec &nbsp;·&nbsp; 10:42 pm</div>
+            <dl>
+              <div><dt>Card</dt><dd>$3,740.00</dd></div>
+              <div><dt>Cash</dt><dd>$540.00</dd></div>
+              <div class="total"><dt>Total sales</dt><dd>$4,280.00</dd></div>
+            </dl>
+            <div class="signed">Shift closed
+              <svg viewBox="0 0 38 28" aria-hidden="true">
+                <path d="M3 13c4 2 6 6 9 11C19 14 29 5 35 3" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <nav class="venues" aria-label="Explore by venue">
+      <div class="wrap venue-row">
+        <span>Built for</span>
+        <a href="#shift" data-venue="cafe"><svg><use href="#cafe"/></svg>Cafés</a>
+        <a href="#shift" data-venue="restaurant"><svg><use href="#restaurant"/></svg>Restaurants</a>
+        <a href="#shift" data-venue="pub"><svg><use href="#pub"/></svg>Pubs</a>
+        <a href="#shift" data-venue="bar"><svg><use href="#bar"/></svg>Bars</a>
+        <a href="#shift" data-venue="bottles"><svg><use href="#bottles"/></svg>Bottle shops</a>
+      </div>
+    </nav>
+
+    <section class="wrap shift section" id="shift" aria-labelledby="shift-heading">
+      <div class="heading-row">
+        <h2 id="shift-heading">One shift, three screens.</h2>
+        <label class="switcher">
+          <svg class="icon"><use href="#store"/></svg>
+          <select id="venue" aria-label="Choose an example venue">
+            <option value="cafe">Café</option>
+            <option value="restaurant">Restaurant</option>
+            <option value="pub" selected>Pub</option>
+            <option value="bar">Bar</option>
+            <option value="bottles">Bottle shop</option>
+          </select>
+          <svg class="icon"><use href="#chevron-down"/></svg>
+        </label>
+      </div>
+      <div class="walkthrough">
+        <div id="stages" role="group" aria-label="Choose a screen">
+          <button type="button" data-stage="order" aria-pressed="true" aria-describedby="order-copy">
+            <span class="step-title"><svg class="icon"><use href="#monitor"/></svg><span>Take an order</span></span>
+          </button>
+          <p class="step-copy" id="order-copy"></p>
+          <button type="button" data-stage="kitchen" aria-pressed="false" aria-describedby="kitchen-copy">
+            <span class="step-title"><svg class="icon"><use href="#cooking-pot"/></svg><span>Send it to the kitchen</span></span>
+          </button>
+          <p class="step-copy" id="kitchen-copy"></p>
+          <button type="button" data-stage="close" aria-pressed="false" aria-describedby="close-copy">
+            <span class="step-title"><svg class="icon"><use href="#receipt-text"/></svg><span>Close the shift</span></span>
+          </button>
+          <p class="step-copy" id="close-copy">Card totals match against Square. Count the drawer and see any difference before you lock up.</p>
+        </div>
+        <div class="example">
+          <div class="terminal">
+            <div class="terminal-head">
+              <svg aria-hidden="true"><use href="#sunrise"/></svg>
+              <span id="venue-name"></span><span id="clock"></span>
+            </div>
+            <div id="display" aria-live="polite"></div>
+            <button type="button" class="button dark" id="advance"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="connections" class="connections section" aria-labelledby="connections-heading">
+      <div class="wrap split">
+        <h2 id="connections-heading">Keep the tools <br>you count on.</h2>
+        <div class="partners">
+          <article>
+            <h3>Square</h3>
+            <p>Send the bill straight to your reader. Payments go into your own Square account, and card totals match up at close.</p>
+          </article>
+          <article>
+            <h3>Xero</h3>
+            <p>Send the day’s sales to Xero when you close, with separate totals for each area of your venue.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap split section" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Before you switch.</h2>
+      <div class="questions">
+        <details>
+          <summary>Can I bring my menu across?</summary>
+          <p>Yes. The first release will support importing your menu from Square POS or a CSV file. You can then choose which items each till sells.</p>
+        </details>
+        <details>
+          <summary>What happens if the internet drops out?</summary>
+          <p>Your till will save orders on the device and sync them when you reconnect. Offline card payments depend on your Square reader and account settings.</p>
+        </details>
+        <details>
+          <summary>What hardware will I need?</summary>
+          <p>You’ll need a till or handheld device and a physical Square reader for card payments. Add a kitchen screen or docket printer wherever your team prepares orders.</p>
+        </details>
+        <details>
+          <summary>Can I set up separate areas in my venue?</summary>
+          <p>Yes. Give the front bar and bistro their own menus, prices and cash drawers. Choose where each docket goes and see the sales for each area at close.</p>
+        </details>
+        <details>
+          <summary>When can I start using HospoWorks?</summary>
+          <p>We’re preparing the first release for Australian venues. Join early access to register your interest in trying it with your team.</p>
+        </details>
+      </div>
+    </section>
+    <section class="closing">
+      <div class="wrap">
+        <h2>Ready for an earlier finish?</h2>
+        <button class="button dark access" type="button">Get early access <svg class="icon"><use href="#arrow-up-right"/></svg></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="#top" aria-label="HospoWorks home">
+      <svg aria-hidden="true"><use href="#sunrise"/></svg>HospoWorks
+    </a>
+    <a href="#top">Back to top <svg class="icon"><use href="#arrow-up"/></svg></a>
+  </footer>
+
+  <dialog id="early" aria-labelledby="dialog-title">
+    <button class="dismiss" type="button" aria-label="Close"><svg class="icon"><use href="#x"/></svg></button>
+    <h2 id="dialog-title">Get early access</h2>
+    <form id="signup">
+      <p>Try HospoWorks at your venue.</p>
+      <label>Work email<input type="email" name="email" placeholder="you@yourvenue.com.au" required autocomplete="email"></label>
+      <label>Venue name<input name="venue" required pattern=".*\S.*" autocomplete="organization"></label>
+      <button class="button orange" type="submit">Join the list <svg class="icon"><use href="#arrow-right"/></svg></button>
+      <small>Preview only. Your details won’t be sent or saved.</small>
+    </form>
+    <div id="thanks" hidden>
+      <p>That’s the end of the sign-up preview. No details were submitted.</p>
+      <button class="button dark" type="button">Back to the site</button>
+    </div>
+  </dialog>
+</body>
+</html>
